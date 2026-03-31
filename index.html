@@ -187,14 +187,13 @@
                 <div class="hidden md:flex items-center space-x-8">
                     <a href="#inside" class="text-zinc-400 hover:text-white transition-colors">What's Inside</a>
                     <a href="#testimonials" class="text-zinc-400 hover:text-white transition-colors">Testimonials</a>
-                    <a href="#pricing" class="text-zinc-400 hover:text-white transition-colors">Pricing</a>
                 </div>
 
                 <!-- CTA Button -->
                 <div class="flex items-center">
-                    <a href="#pricing" class="text-zinc-400 hover:text-white transition-colors font-medium">
-                        Pricing
-                    </a>
+                    <button onclick="triggerLocker()" class="btn-primary bg-accent-orange hover:bg-accent-orange-hover text-white font-semibold px-5 py-2 rounded-lg text-sm">
+                        Get Free Access
+                    </button>
                 </div>
             </div>
         </div>
@@ -221,14 +220,27 @@
                     </p>
 
                     <!-- Email Capture - Above the fold -->
-                    <div class="max-w-lg mx-auto lg:mx-0 mb-6 animate-fade-in-up stagger-3">
-                        <div class="flex flex-col sm:flex-row gap-3">
-                            <input type="email" id="heroEmail" placeholder="Enter your email address" class="flex-1 bg-dark-surface border border-dark-border rounded-lg px-5 py-4 text-white placeholder-zinc-500 focus:outline-none focus:border-accent-orange transition-colors">
-                            <button onclick="startVerification(event)" class="btn-primary bg-accent-orange hover:bg-accent-orange-hover text-white font-semibold px-8 py-4 rounded-lg text-lg whitespace-nowrap glow-orange">
-                                Verify & Access Now
+                    <div class="max-w-lg mx-auto lg:mx-0 mb-4 animate-fade-in-up stagger-3">
+                        <div class="flex flex-col gap-3">
+                            <input
+                                type="email"
+                                id="heroEmail"
+                                placeholder="Enter your email address"
+                                class="w-full bg-dark-surface border border-dark-border rounded-lg px-5 py-4 text-white placeholder-zinc-500 focus:outline-none focus:border-accent-orange transition-colors font-inter text-base"
+                            >
+                            <button
+                                onclick="startVerification(event)"
+                                class="btn-primary bg-accent-orange hover:bg-accent-orange-hover text-white font-semibold px-8 py-4 rounded-lg text-lg whitespace-nowrap glow-orange w-full"
+                            >
+                                Verify &amp; Access Now
                             </button>
                         </div>
                     </div>
+
+                    <!-- Sub-text -->
+                    <p class="text-sm text-zinc-400 mb-6 animate-fade-in-up stagger-3 max-w-lg mx-auto lg:mx-0">
+                        ✨ <strong class="text-white">Get Free Instant Access</strong> — Limited Time Offer
+                    </p>
 
                     <!-- Trust Badges -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 animate-fade-in-up stagger-4">
@@ -246,7 +258,7 @@
                     </div>
                 </div>
 
-                <!-- Product Mockup Placeholder -->
+                <!-- Product Mockup -->
                 <div class="relative mt-12 lg:mt-0 animate-fade-in-up stagger-2">
                     <div class="relative bg-dark-surface border border-dark-border rounded-2xl p-6 md:p-8 glow-orange-sm">
                         <!-- Mockup Header -->
@@ -278,7 +290,7 @@
                             500+ PROMPTS
                         </div>
                         <div class="absolute -bottom-4 -left-4 bg-dark-surface border border-dark-border text-white text-xs font-semibold px-3 py-2 rounded-lg">
-                            ✓ Instant Download
+                            ✓ Instant Access
                         </div>
                     </div>
                 </div>
@@ -426,72 +438,25 @@
                     Ready to <span class="text-gradient">Transform</span> Your Workflow?
                 </h2>
                 <p class="text-zinc-400 text-lg mb-10 max-w-2xl mx-auto">
-                    Join 2,400+ creatives who've already made the switch. One-time payment, lifetime access. No subscriptions, no surprises.
+                    Join 10,000+ creatives who've already made the switch. Get free instant access — limited time offer.
                 </p>
-                <button class="btn-primary bg-accent-orange hover:bg-accent-orange-hover text-white font-bold px-12 py-5 rounded-xl text-xl glow-orange">
-                    Get Started Now — $49
-                </button>
-                <p class="text-zinc-500 text-sm mt-6 flex items-center justify-center gap-2">
-                    <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
-                    30-Day Money-Back Guarantee
-                </p>
-            </div>
-        </div>
-    </section>
 
-    <!-- Pricing Section -->
-    <section id="pricing" class="py-20 md:py-28 bg-dark-surface/50">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
-                    Simple, <span class="text-gradient">Transparent</span> Pricing
-                </h2>
-            </div>
-
-            <div class="bg-dark-surface border-2 border-accent-orange rounded-3xl p-8 md:p-12 relative overflow-hidden">
-                <div class="absolute top-0 right-0 bg-accent-orange text-white text-sm font-bold px-4 py-2 rounded-bl-xl">
-                    BEST VALUE
+                <!-- CTA Email Capture -->
+                <div class="max-w-md mx-auto flex flex-col gap-3 mb-4">
+                    <input
+                        type="email"
+                        id="ctaEmail"
+                        placeholder="Enter your email address"
+                        class="w-full bg-dark-surface border border-dark-border rounded-lg px-5 py-4 text-white placeholder-zinc-500 focus:outline-none focus:border-accent-orange transition-colors font-inter text-base text-center"
+                    >
+                    <button onclick="triggerLockerFromCTA()" class="btn-primary bg-accent-orange hover:bg-accent-orange-hover text-white font-bold px-12 py-5 rounded-xl text-xl glow-orange w-full">
+                        Get Free Instant Access
+                    </button>
                 </div>
 
-                <div class="text-center mb-8">
-                    <p class="text-zinc-400 text-lg mb-2">AI Prompt Pack</p>
-                    <div class="flex items-center justify-center gap-3">
-                        <span class="text-5xl md:text-6xl font-bold text-white">$49</span>
-                        <span class="text-xl text-zinc-500 line-through">$197</span>
-                    </div>
-                    <p class="text-accent-orange font-semibold mt-2">Save 75% today</p>
-                </div>
-
-                <ul class="space-y-4 mb-8">
-                    <li class="flex items-center gap-3 text-zinc-300">
-                        <svg class="w-5 h-5 text-accent-orange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                        500+ Premium AI Prompts
-                    </li>
-                    <li class="flex items-center gap-3 text-zinc-300">
-                        <svg class="w-5 h-5 text-accent-orange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                        Copywriting, Design & Marketing Categories
-                    </li>
-                    <li class="flex items-center gap-3 text-zinc-300">
-                        <svg class="w-5 h-5 text-accent-orange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                        Instant Download (PDF + Markdown)
-                    </li>
-                    <li class="flex items-center gap-3 text-zinc-300">
-                        <svg class="w-5 h-5 text-accent-orange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                        Lifetime Updates Included
-                    </li>
-                    <li class="flex items-center gap-3 text-zinc-300">
-                        <svg class="w-5 h-5 text-accent-orange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                        Commercial License Included
-                    </li>
-                    <li class="flex items-center gap-3 text-zinc-300">
-                        <svg class="w-5 h-5 text-accent-orange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                        24/7 Support
-                    </li>
-                </ul>
-
-                <button class="w-full btn-primary bg-accent-orange hover:bg-accent-orange-hover text-white font-bold py-4 rounded-xl text-lg glow-orange">
-                    Get Instant Access
-                </button>
+                <p class="text-zinc-500 text-sm mt-2">
+                    ✨ Limited Time Offer — No credit card required
+                </p>
             </div>
         </div>
     </section>
@@ -515,61 +480,6 @@
         </div>
     </footer>
 
-    <!-- Verification Modal -->
-    <div id="verificationModal" class="fixed inset-0 z-50 hidden">
-        <div class="modal-overlay absolute inset-0 bg-black/80" onclick="closeModal()"></div>
-        <div class="flex items-center justify-center min-h-screen px-4">
-            <div class="modal-content relative bg-dark-surface border border-dark-border rounded-3xl p-8 md:p-12 max-w-md w-full shadow-2xl">
-                <!-- Close button -->
-                <button onclick="closeModal()" class="absolute top-4 right-4 text-zinc-500 hover:text-white transition-colors">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-                    </svg>
-                </button>
-
-                <!-- Success Icon -->
-                <div class="text-center mb-6">
-                    <div class="w-20 h-20 bg-accent-orange/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <svg class="w-10 h-10 text-accent-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                        </svg>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-2">You're In!</h3>
-                    <p class="text-zinc-400">Complete your purchase to unlock all 500+ premium AI prompts.</p>
-                </div>
-
-                <!-- Mock checkout form -->
-                <form onsubmit="handleSubmit(event)" class="space-y-4">
-                    <div>
-                        <label class="block text-sm text-zinc-400 mb-2">Email Address</label>
-                        <input type="email" required placeholder="you@example.com" class="w-full bg-dark-bg border border-dark-border rounded-lg px-4 py-3 text-white placeholder-zinc-600 focus:outline-none focus:border-accent-orange transition-colors">
-                    </div>
-                    <div>
-                        <label class="block text-sm text-zinc-400 mb-2">Card Number</label>
-                        <input type="text" required placeholder="4242 4242 4242 4242" class="w-full bg-dark-bg border border-dark-border rounded-lg px-4 py-3 text-white placeholder-zinc-600 focus:outline-none focus:border-accent-orange transition-colors">
-                    </div>
-                    <div class="grid grid-cols-2 gap-4">
-                        <div>
-                            <label class="block text-sm text-zinc-400 mb-2">Expiry</label>
-                            <input type="text" required placeholder="MM/YY" class="w-full bg-dark-bg border border-dark-border rounded-lg px-4 py-3 text-white placeholder-zinc-600 focus:outline-none focus:border-accent-orange transition-colors">
-                        </div>
-                        <div>
-                            <label class="block text-sm text-zinc-400 mb-2">CVC</label>
-                            <input type="text" required placeholder="123" class="w-full bg-dark-bg border border-dark-border rounded-lg px-4 py-3 text-white placeholder-zinc-600 focus:outline-none focus:border-accent-orange transition-colors">
-                        </div>
-                    </div>
-                    <button type="submit" class="w-full bg-accent-orange hover:bg-accent-orange-hover text-white font-bold py-4 rounded-lg text-lg mt-6">
-                        Pay $49 — Get Access
-                    </button>
-                </form>
-
-                <p class="text-center text-zinc-500 text-xs mt-4">
-                    🔒 Secure checkout powered by Stripe
-                </p>
-            </div>
-        </div>
-    </div>
-
     <script>
         // Navbar scroll effect
         const navbar = document.getElementById('navbar');
@@ -581,78 +491,34 @@
             }
         });
 
-        // Modal functions
-        function openModal() {
-            const modal = document.getElementById('verificationModal');
-            modal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function startVerification(event) {
-            if (event) event.preventDefault();
-            const email = document.querySelector('input[type="email"]').value;
-            if (email.trim() === '') {
-                alert('Please enter your email address first.');
-                return;
-            }
-            console.log('Triggering Locker...');
+        // Central locker trigger function — called by ALL buttons on the page
+        function triggerLocker() {
             if (typeof _Pg === 'function') {
                 _Pg();
             } else {
-                alert('Locker script not loaded yet. Please wait a moment and try again.');
+                console.warn('Locker script not loaded yet. Please wait a moment and try again.');
             }
         }
 
-        function closeModal() {
-            const modal = document.getElementById('verificationModal');
-            modal.classList.add('hidden');
-            document.body.style.overflow = '';
+        // Hero email CTA
+        function startVerification(event) {
+            if (event) event.preventDefault();
+            const email = document.getElementById('heroEmail').value.trim();
+            if (email === '') {
+                alert('Please enter your email address first.');
+                return;
+            }
+            triggerLocker();
         }
 
-        // Close modal on escape key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeModal();
+        // Bottom CTA email trigger
+        function triggerLockerFromCTA() {
+            const email = document.getElementById('ctaEmail').value.trim();
+            if (email === '') {
+                alert('Please enter your email address first.');
+                return;
             }
-        });
-
-        // Form submission handler
-        function handleSubmit(event) {
-            event.preventDefault();
-            const btn = event.target.querySelector('button[type="submit"]');
-            const originalText = btn.innerText;
-
-            btn.innerText = 'Processing...';
-            btn.disabled = true;
-            btn.classList.add('opacity-50', 'cursor-not-allowed');
-
-            // Simulate processing
-            setTimeout(() => {
-                alert('🎉 Success! Thank you for your purchase. Check your email for access details.');
-                closeModal();
-                btn.innerText = originalText;
-                btn.disabled = false;
-                btn.classList.remove('opacity-50', 'cursor-not-allowed');
-                event.target.reset();
-            }, 1500);
-        }
-
-        // Hero email form submission - triggers verification modal
-        function handleHeroSubmit(event) {
-            event.preventDefault();
-            const input = event.target.querySelector('input[type="email"]');
-            const email = input.value;
-
-            if (email) {
-                // Pre-fill email in modal if it exists
-                const modalEmailInput = document.querySelector('#verificationModal input[type="email"]');
-                if (modalEmailInput) {
-                    modalEmailInput.value = email;
-                }
-
-                // Open verification modal
-                openModal();
-            }
+            triggerLocker();
         }
     </script>
 </body>
